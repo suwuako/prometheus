@@ -21,4 +21,6 @@ Hashmap **grab_symbol_table(Elf_header elf_header, Section_header *section_heade
 char *get_symbol_name(Elf_header ehead, Section_header shead, int offset, Args args, char *fn);
 LinkedList *grab_symbol_names(Elf_header eh, Section_header *sh, Args args, char *fn);
 
+Elf64_Sym read_symbol_entry(FILE *fd, Section_header sh_symtab, Elf_header header);
+
 #endif
